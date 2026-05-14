@@ -1,0 +1,32 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+
+# AWS credentials
+.aws/
+*.pem
+
+# Environment + secrets
+.env
+.env.*
+*.key
+secrets/
+
+# OS / IDE noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / dependency artifacts
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
