@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello from Terraform</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 80px auto;
+      padding: 0 24px;
+      line-height: 1.6;
+      color: #1a1a1a;
+    }
+    h1 {
+      color: #232f3e;
+      border-bottom: 3px solid #ff9900;
+      padding-bottom: 12px;
+    }
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+      font-size: 90%;
+    }
+    .badge {
+      display: inline-block;
+      background: #232f3e;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-family: "SF Mono", Menlo, monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello from your first Terraform deploy</h1>
+  <p>This page is served from an AWS S3 bucket, fronted by Amazon CloudFront.</p>
+
+  <h2>Architecture</h2>
+  <ul>
+    <li><strong>Amazon S3</strong> — stores this <code>index.html</code> file in a bucket configured for static website hosting</li>
+    <li><strong>Amazon CloudFront</strong> — caches and serves this page from 400+ global edge locations with free HTTPS</li>
+    <li><strong>Terraform</strong> — declared all infrastructure as code; deployed via <code>terraform apply</code></li>
+  </ul>
+
+  <h2>Status</h2>
+  <p><span class="badge">DEPLOYED</span> — built as part of the 2026 cloud sprint.</p>
+
+  <p style="margin-top: 60px; font-size: 13px; color: #888;">
+    Built with Terraform v1.x · Hosted on AWS · Region: eu-west-2
+  </p>
+</body>
+</html>
